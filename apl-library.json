@@ -1,0 +1,18 @@
+{
+  "name": "svglib",
+  "version": "1.0.0",
+  "title": "مكتبة svglib للغة APL",
+  "description": "SVG إلى ReportLab. كلمات عربية للغة APL تلف حزمة svglib.",
+  "entry": "svglib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "svglib"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "svglib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-svglib"
+}
